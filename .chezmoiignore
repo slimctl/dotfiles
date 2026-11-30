@@ -4,3 +4,4 @@
 .ssh
 {{- end }}
 README.md
+CLAUDE.md
