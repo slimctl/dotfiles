@@ -12,7 +12,7 @@ hide_tab_bar_when_single_tab = false
 pane_outer_borders = false
 tab_bar_right = [
   { type = "command", command = "~/.config/herdr/kube-status.sh", interval_seconds = 5, timeout_seconds = 2 },
-  { type = "hostname" },
+  { type = "text", text = "{{ .chezmoi.hostname | trunc 16 }}" },
   { type = "datetime", format = "%H:%M" },
 ]
 tab_bar_right_separator = " · "
