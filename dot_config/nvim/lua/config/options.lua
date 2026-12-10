@@ -1,5 +1,5 @@
--- use osc52 over ssh sessions
-if os.getenv("SSH_TTY") or (not os.getenv("DISPLAY") and not os.getenv("WAYLAND_DISPLAY")) then
+-- use osc52 over ssh sessions and inside herdr (panes inherit the server env, so SSH_TTY is unreliable)
+if os.getenv("SSH_TTY") or os.getenv("HERDR_ENV") or (not os.getenv("DISPLAY") and not os.getenv("WAYLAND_DISPLAY")) then
   local osc52 = require("vim.ui.clipboard.osc52")
 
   local function sync_clipboard()

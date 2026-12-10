@@ -18,6 +18,16 @@
 [delta]
   syntax-theme = Catppuccin Mocha
 
+  side-by-side = true
+  line-numbers = true
+
+  # minimale file header: één regel, geen kader
+  file-style = bold
+  file-decoration-style = none
+
+  # hunk headers weglaten (de regelnummers staan al in de marge)
+  hunk-header-style = omit
+
 [includeIf "hasconfig:remote.*.url:*github.com*/**"]
   path = ~/.config/git/config_github
 
